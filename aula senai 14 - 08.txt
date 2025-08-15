@@ -1,0 +1,67 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using static System.Console;
+
+namespace ConsoleApp1
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            int a = 18;
+            if (a < 0)
+                {
+                WriteLine($"O numero {a} é negativo!");
+
+            }
+            else if(a > 0 && a <= 10)
+            {
+                WriteLine($"O numero {a} esta entre 0 e 10!");
+
+            }else
+            {
+                WriteLine($"O numero {a}é maior que 10!");
+            }
+            ReadKey();
+
+        }
+    }
+}
+===========================================================================================================
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using static System.Console;
+
+namespace ConsoleApp1
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            int a = 2;
+                if(a < 0)
+            {
+                WriteLine($"O numero {a} é negativo!");
+
+            }
+                else
+
+                if(a == 0)
+            {
+                WriteLine($"O numero {a} é igual a zero!");
+            }
+                else
+            {
+                WriteLine($"O numero {a} é positivo!");
+            }
+            ReadKey();
+        }
+    }
+}
+=================================================================================================================
